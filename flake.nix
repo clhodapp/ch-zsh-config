@@ -44,8 +44,8 @@
           "aarch64-linux"
         ];
 
-        projects = {
-          inherit caisson;
+        projects = dependencies: {
+          inherit (dependencies) caisson;
         };
 
         inherit (caisson.lib.caisson.conventions ./.) modules configs pkgSets;
